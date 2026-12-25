@@ -50,7 +50,7 @@ WasteMatch bridges this gap by providing a digital marketplace where businesses 
 
 ## Academic Project
 
-Developed as part of the Backend Development Fundamentals course at Aurora Deemed to be University.
+Developed as part of the Backend Development Fundamentals project.
 
 ## Vision
 
