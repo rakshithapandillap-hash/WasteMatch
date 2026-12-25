@@ -1,0 +1,257 @@
+.wm-account {
+  min-height: 100svh;
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  background: var(--color-warm-ivory);
+  color: var(--color-charcoal);
+}
+.wm-account__visual {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  display: flex;
+  align-items: end;
+  padding: clamp(24px, 5vw, 76px);
+  color: white;
+  background:
+    linear-gradient(180deg, #102d2314, #102d23 95%),
+    url('/images/warehouse-surplus.webp') center / cover;
+}
+.wm-account__story h2 {
+  font: 800 clamp(36px, 5vw, 75px) / 1.02 var(--font-display);
+}
+.wm-account__story p {
+  max-width: 34ch;
+  margin-top: 16px;
+  color: #d7f8e8;
+}
+.wm-account__content {
+  display: grid;
+  place-items: center;
+  padding: clamp(24px, 5vw, 76px);
+}
+.wm-account__form,
+.wm-account-panel {
+  width: min(100%, 620px);
+}
+.wm-account__form > header,
+.wm-account-panel > header {
+  margin: 24px 0;
+}
+.wm-account__form h1,
+.wm-account-panel h1 {
+  font: 800 clamp(28px, 4vw, 45px) / 1.15 var(--font-display);
+}
+.wm-account__form header p,
+.wm-account-panel header p {
+  margin-top: 8px;
+  color: var(--color-on-surface-variant);
+}
+.wm-account__back {
+  margin-top: 24px;
+}
+.wm-account__form > a.wm-account__back {
+  display: block;
+  width: fit-content;
+}
+.wm-account a,
+.wm-account-panel a {
+  color: var(--color-deep-forest);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.wm-account-fields {
+  display: grid;
+  gap: 14px;
+}
+.wm-account-field {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+.wm-account-field input:not([type='checkbox']),
+.wm-account-field select,
+.wm-account-field textarea {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 9px 12px;
+  border: 1px solid var(--color-muted-sage);
+  border-radius: var(--radius-md);
+  color: var(--color-charcoal);
+  background: white;
+  font: inherit;
+  font-weight: 400;
+}
+.wm-account-field textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+.wm-account-password {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.wm-account-button {
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid var(--color-deep-forest);
+  border-radius: var(--radius-md);
+  background: var(--color-deep-forest);
+  color: white;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.wm-account-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+.wm-account-button--secondary {
+  color: var(--color-deep-forest);
+  background: transparent;
+}
+.wm-account-button--danger {
+  background: var(--color-error-red);
+  border-color: var(--color-error-red);
+}
+.wm-account-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+.wm-account-error,
+.wm-account-notice {
+  padding: 12px;
+  border-radius: var(--radius-md);
+  margin: 12px 0;
+}
+.wm-account-error {
+  color: var(--color-error-red);
+  background: var(--color-error-container);
+}
+.wm-account-notice {
+  color: var(--color-deep-forest);
+  background: var(--color-success-container);
+}
+.wm-account-steps {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+}
+.wm-account-steps li {
+  text-align: center;
+  border-bottom: 3px solid var(--color-soft-grey);
+  padding: 0 0 8px;
+  font-size: 0.85rem;
+}
+.wm-account-steps [aria-current='step'] {
+  border-color: var(--color-emerald);
+  font-weight: 700;
+}
+.wm-account-choices {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid var(--color-muted-sage);
+  border-radius: var(--radius-md);
+}
+.wm-account-choices label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.wm-account-details {
+  display: grid;
+  gap: 8px;
+}
+.wm-account-details div {
+  display: grid;
+  grid-template-columns: minmax(110px, 0.75fr) minmax(0, 1.25fr);
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--color-soft-grey);
+}
+.wm-account-details dt {
+  color: var(--color-on-surface-variant);
+}
+.wm-account-details dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.wm-account-workspace {
+  min-height: 100svh;
+  background: var(--color-warm-ivory);
+}
+.wm-account-panel {
+  margin-inline: auto;
+  padding: 24px;
+}
+.wm-account-panel nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.wm-account-list {
+  display: grid;
+  gap: 8px;
+  margin-top: 16px;
+}
+.wm-account-dialog {
+  width: min(calc(100% - 32px), 480px);
+  max-height: calc(100% - 32px);
+  margin: auto;
+  border: 0;
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  color: var(--color-charcoal);
+}
+.wm-account-dialog::backdrop {
+  background: #102d23b3;
+}
+@media (max-width: 700px) {
+  .wm-account {
+    display: flex;
+    flex-direction: column;
+  }
+  .wm-account__visual {
+    order: 1;
+    position: static;
+    height: auto;
+    min-height: 170px;
+  }
+  .wm-account__content {
+    display: block;
+    padding: 24px 16px;
+  }
+}
+
+.wm-account-panel--wide {
+  width: min(100%, 1150px);
+}
+
+.wm-session-error {
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  color: var(--color-charcoal);
+}
+
+.wm-session-error .wm-account-panel {
+  background: white;
+  border: 1px solid var(--color-muted-sage);
+  border-radius: var(--radius-lg);
+}
+
+.wm-session-error button {
+  margin-top: 16px;
+}
+
+.wm-session-error button:focus-visible {
+  outline: 2px solid var(--color-deep-forest);
+  outline-offset: 3px;
+}

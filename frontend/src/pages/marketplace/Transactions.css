@@ -1,0 +1,52 @@
+.wm-tx-status--completed,
+.wm-tx-status--ready {
+  background: #c7f58a;
+}
+.wm-tx-status--cancelled {
+  background: #fff2ef;
+  color: #b42318;
+}
+.wm-tx-back {
+  margin-top: 0.75rem;
+}
+.wm-tx-reviews li p {
+  flex-basis: 100%;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.wm-tx-brand {
+  color: #247a52;
+  font-weight: 800;
+}
+.wm-quote-timeline li {
+  animation: wm-quote-appear 180ms ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .wm-quote-timeline li {
+    animation: none;
+  }
+}
+@media print {
+  body:has(.wm-tx-print)
+    :is(
+      .wm-workspace-sidebar,
+      .wm-workspace-top,
+      .wm-workspace-drawer,
+      .wm-workspace-skip,
+      .wm-tx-no-print
+    ) {
+    display: none !important;
+  }
+  body:has(.wm-tx-print) :is(.wm-workspace, .wm-workspace-main) {
+    display: block;
+    margin: 0;
+    padding: 0;
+  }
+  .wm-tx-print {
+    color: black;
+    font-size: 10pt;
+  }
+  .wm-tx-print .wm-quote-panel {
+    break-inside: avoid;
+  }
+}

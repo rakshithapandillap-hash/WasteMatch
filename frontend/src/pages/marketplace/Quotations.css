@@ -1,0 +1,164 @@
+﻿.wm-quote {
+  display: grid;
+  gap: 1rem;
+  max-width: 72rem;
+  margin: auto;
+  min-width: 0;
+}
+.wm-quote-panel,
+.wm-quote-dialog {
+  padding: clamp(1rem, 3vw, 1.75rem);
+  border: 1px solid #dce5db;
+  border-radius: 1rem;
+  background: white;
+  color: #14221c;
+  min-width: 0;
+}
+.wm-quote-panel a,
+.wm-quote a {
+  color: #247a52;
+  font-weight: 700;
+}
+.wm-quote :is(h1, h2),
+.wm-quote-panel h2 {
+  color: #102d23;
+  font-family: Manrope, sans-serif;
+  overflow-wrap: anywhere;
+}
+.wm-quote-dialog {
+  width: min(38rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  margin: auto;
+}
+.wm-quote-dialog::backdrop {
+  background: rgb(16 45 35 / 70%);
+}
+.wm-quote-dialog[open] {
+  animation: wm-quote-appear 180ms ease-out;
+}
+@keyframes wm-quote-appear {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+.wm-quote-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 0.85rem;
+  margin: 1rem 0;
+}
+.wm-quote-grid label {
+  display: grid;
+  gap: 0.35rem;
+  min-width: 0;
+  font-weight: 600;
+}
+.wm-quote-grid :is(input, select, textarea) {
+  width: 100%;
+  min-width: 0;
+  padding: 0.65rem;
+  border: 1px solid #66756c;
+  border-radius: 0.5rem;
+  font: inherit;
+  background: white;
+  color: #14221c;
+}
+.wm-quote-grid textarea {
+  min-height: 5rem;
+  resize: vertical;
+}
+.wm-quote-grid div {
+  padding: 0.75rem;
+  background: #f4f5ed;
+  border-radius: 0.65rem;
+}
+.wm-quote-grid dd {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+.wm-quote-list,
+.wm-quote-timeline {
+  list-style: none;
+  margin: 1rem 0;
+  padding: 0;
+}
+.wm-quote-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #dce5db;
+}
+.wm-quote-list small,
+.wm-quote-timeline time {
+  display: block;
+  color: #53645a;
+  overflow-wrap: anywhere;
+}
+.wm-quote-status {
+  width: fit-content;
+  padding: 0.25rem 0.6rem;
+  border-radius: 2rem;
+  background: #c7f58a;
+  color: #102d23;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+.wm-quote-material,
+.wm-quote-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0.75rem 0;
+}
+.wm-quote-material img {
+  width: 6rem;
+  height: 5rem;
+  border-radius: 0.65rem;
+  object-fit: cover;
+}
+.wm-quote-terms {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.wm-quote-timeline li {
+  border-inline-start: 3px solid #247a52;
+  padding: 0.5rem 1rem;
+  margin-bottom: 0.75rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  .wm-quote-dialog[open] {
+    animation: none;
+  }
+}
+
+.wm-quote-status--pending {
+  background: #f4f5ed;
+}
+.wm-quote-status--rejected {
+  background: #fff2ef;
+  color: #b42318;
+}
+.wm-quote-status--withdrawn,
+.wm-quote-status--expired {
+  background: #edf0eb;
+  color: #47574c;
+}
+
+.wm-quote-list img {
+  width: 4rem;
+  height: 3rem;
+  border-radius: 0.4rem;
+  object-fit: cover;
+}
+.wm-simple-request > .wm-quote-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  align-items: start;
+}
+.wm-simple-request label {
+  margin-block: 0.75rem;
+}

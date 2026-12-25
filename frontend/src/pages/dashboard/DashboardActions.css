@@ -1,0 +1,129 @@
+.wm-dashboard-quick-actions h2 {
+  margin: 0 0 16px;
+  color: var(--color-deep-forest);
+  font: 800 clamp(1.25rem, 2vw, 1.5rem) var(--font-display);
+}
+
+.wm-dashboard-action-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.wm-dashboard-action-card {
+  display: grid;
+  grid-template-rows: 1fr 30px;
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--color-soft-grey);
+  border-radius: 16px;
+  background: #fff;
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    border-color 180ms ease;
+}
+
+.wm-dashboard-action-primary {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--color-deep-forest);
+}
+
+.wm-dashboard-action-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.wm-dashboard-action-icon {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 48px;
+  block-size: 48px;
+  border-radius: 12px;
+  background: var(--color-deep-forest);
+  color: var(--color-lime-accent);
+}
+
+.wm-dashboard-action-arrow {
+  color: #247a52;
+  transition: transform 180ms ease;
+}
+
+.wm-dashboard-action-card h3 {
+  margin: 0;
+  font: 800 1.1875rem/1.25 var(--font-display);
+}
+
+.wm-dashboard-action-card p {
+  margin: 0;
+  color: #53645a;
+  font: 400 0.875rem/1.5 var(--font-body);
+}
+
+.wm-dashboard-action-caption {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--color-soft-grey);
+  color: #247a52;
+  font-weight: 700;
+  font-size: 0.875rem;
+}
+
+.wm-dashboard-action-card .wm-dashboard-action-secondary {
+  align-self: end;
+  margin-top: 8px;
+  color: #53645a;
+  font-weight: 600;
+  font-size: 0.8125rem;
+  width: fit-content;
+}
+
+.wm-dashboard-action-card a:hover .wm-dashboard-action-caption,
+.wm-dashboard-action-card .wm-dashboard-action-secondary:hover {
+  color: var(--color-deep-forest);
+}
+
+.wm-dashboard-action-card:focus-within {
+  border-color: #247a52;
+}
+
+@media (hover: hover) {
+  .wm-dashboard-action-card:hover {
+    transform: translateY(-3px);
+    border-color: #247a52;
+    box-shadow: var(--shadow-md);
+  }
+
+  .wm-dashboard-action-primary:hover .wm-dashboard-action-arrow {
+    transform: translate(2px, -2px);
+  }
+}
+
+@media (max-width: 1199px) {
+  .wm-dashboard-action-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 540px) {
+  .wm-dashboard-action-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wm-dashboard-action-card,
+  .wm-dashboard-action-arrow {
+    transition: none;
+  }
+
+  .wm-dashboard-action-card:hover,
+  .wm-dashboard-action-primary:hover .wm-dashboard-action-arrow {
+    transform: none;
+  }
+}

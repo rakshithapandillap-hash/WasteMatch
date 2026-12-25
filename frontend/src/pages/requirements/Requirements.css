@@ -1,0 +1,84 @@
+﻿.wm-requirements {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+.wm-requirement-tabs {
+  border-bottom: 1px solid var(--color-soft-grey);
+  padding-bottom: 10px;
+  gap: 12px;
+}
+.wm-requirement-tabs a {
+  padding: 7px 11px;
+  border-radius: var(--radius-md);
+}
+.wm-requirement-tabs [aria-current] {
+  background: var(--color-lime-accent);
+  color: var(--color-deep-forest);
+  font-weight: 700;
+}
+.wm-requirement-filters,
+.wm-requirement-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 14px;
+}
+.wm-requirement-filters label {
+  display: grid;
+  gap: 4px;
+  font-size: 0.87rem;
+  font-weight: 600;
+}
+.wm-requirement-filters > :last-child {
+  align-self: end;
+}
+.wm-requirement-form fieldset {
+  border: 0;
+  padding: 0;
+  min-width: 0;
+}
+.wm-requirement-form legend {
+  font-family: var(--font-display);
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.wm-requirement-matches,
+.wm-requirement-match,
+.wm-requirement-score {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  min-width: 0;
+}
+.wm-requirement-score meter {
+  width: 100%;
+  height: 0.8rem;
+}
+.wm-requirement-score ul {
+  padding-left: 18px;
+  font-size: 0.85rem;
+}
+.wm-requirement-score summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+.wm-requirement-card {
+  transition: box-shadow var(--duration-state);
+}
+.wm-requirement-card:hover {
+  box-shadow: var(--shadow-sm);
+}
+@media (max-width: 580px) {
+  .wm-requirement-form .wm-market-fields--pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wm-requirement-card {
+    transition: none;
+  }
+}
+
+.wm-requirement-matches .wm-requirement-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
+}

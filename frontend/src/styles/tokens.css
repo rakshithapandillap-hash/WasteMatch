@@ -1,0 +1,105 @@
+/**
+ * WasteMatch Design System Tokens
+ * Derived from the approved Google Stitch design exports.
+ */
+:root {
+  /* Core Brand Palette */
+  --color-deep-forest: #102d23;
+  --color-lime-accent: #c7f58a;
+  --color-emerald: #247a52;
+  --color-warm-ivory: #f4f5ed;
+  --color-charcoal: #14221c;
+  --color-white: #ffffff;
+  --color-muted-sage: #66756c;
+  --color-soft-grey: #dce5db;
+  --color-error-red: #b42318;
+
+  /* Light Surface & Text Semantics */
+  --color-primary: #102d23;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #d7f8e8;
+  --color-on-primary-container: #102d23;
+  --color-secondary: #247a52;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #e5f5e9;
+  --color-on-secondary-container: #102d23;
+
+  --color-surface: #ffffff;
+  --color-surface-low: #f4f5ed;
+  --color-surface-container: #ecf2ed;
+  --color-surface-high: #dce5db;
+  --color-on-surface: #14221c;
+  --color-on-surface-variant: #536259;
+  --color-outline: #66756c;
+  --color-outline-variant: #dce5db;
+
+  /* Dark Section Semantics */
+  --color-dark-surface: #102d23;
+  --color-dark-surface-low: #14221c;
+  --color-dark-surface-container: #19362b;
+  --color-dark-surface-high: #26332c;
+  --color-dark-on-surface: #ffffff;
+  --color-dark-on-surface-variant: #bacac0;
+  --color-dark-border: rgba(255, 255, 255, 0.14);
+  --color-dark-border-strong: rgba(255, 255, 255, 0.3);
+
+  /* Semantic Status Colors */
+  --color-success: #247a52;
+  --color-on-success: #ffffff;
+  --color-success-container: #e5f5e9;
+  --color-warning: #b45309;
+  --color-on-warning: #ffffff;
+  --color-warning-container: #fef3c7;
+  --color-error: #b42318;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffedea;
+
+  /* Typography */
+  --font-display: 'Manrope', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Spacing Scale */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+  --space-4xl: 96px;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(16, 45, 35, 0.06);
+  --shadow-md: 0 6px 18px rgba(16, 45, 35, 0.08);
+  --shadow-lg: 0 14px 36px rgba(16, 45, 35, 0.14);
+
+  /* Layout Containers & Breakpoints (Reference: 360, 768, 1024, 1440, 1920) */
+  --container-max: 1280px;
+  --container-narrow: 896px;
+  --container-marketplace: 1440px;
+
+  /* Motion Durations & Curves */
+  --duration-state: 150ms;
+  --duration-enter: 280ms;
+  --duration-exit: 180ms;
+  --duration-hero: 700ms;
+  --duration-hero-pan: 26s;
+  --duration-float: 7s;
+
+  --ease-state: cubic-bezier(0.2, 0, 0, 1);
+  --ease-enter: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Focus Rings */
+  --focus-ring-light: 2px solid #247a52;
+  --focus-ring-dark: 2px solid #c7f58a;
+}
